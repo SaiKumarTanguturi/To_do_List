@@ -43,7 +43,7 @@ src/
 ## ⚙️ Installation & Setup
 
 1. Clone the repository
-   git clone https://github.com/your-username/todo-list-app.git
+   git clone https://github.com/SaiKumarTanguturi/To_do_List/tree/main
 
 2. Navigate to project folder
    cd todo-list-app
