@@ -1,16 +1,83 @@
-# React + Vite
+# 📝 ToDo List App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and user-friendly ToDo List application built using **React.js**. This app helps users manage daily tasks efficiently with features like adding, updating, deleting, and tracking progress.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+* Add new tasks
+* Update tasks
+* Delete tasks
+* Track task completion with a progress bar
+* Clear all tasks
+* Set task priority (High, Medium, Low)
+* Categorize tasks (General, Work, Personal)
+* Data stored in LocalStorage (persists after refresh)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React.js (useState, useEffect)
+* CSS
+* LocalStorage API
+
+---
+
+## 📂 Project Structure
+
+src/
+├── components/
+│   ├── TaskForm.js
+│   ├── TaskList.js
+│   ├── ProgressTracker.js
+│   └── style.css
+├── App.js
+└── index.js
+
+---
+<img width="1591" height="654" alt="Screenshot 2026-04-14 100603" src="https://github.com/user-attachments/assets/d2bbb2b5-a97c-453c-aec6-c6bca2e521e9" />
+
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository
+   git clone https://github.com/your-username/todo-list-app.git
+
+2. Navigate to project folder
+   cd todo-list-app
+
+3. Install dependencies
+   npm install
+
+4. Run the app
+   npm start
+
+---
+
+## 💡 How It Works
+
+Tasks are stored using React state (useState). Whenever tasks update, they are saved to LocalStorage using useEffect. Components communicate using props, and progress is calculated based on completed tasks.
+
+---
+
+## 🔮 Future Enhancements
+
+* Add due dates
+* Notifications
+* Dark mode
+* Backend integration (Node.js / Firebase)
+
+---
+
+## 👨‍💻 Author
+
+Tanguturi Sai Kumar
+B.Tech CSE | React Developer
+
+---
+
+## ⭐ Support
+
+If you like this project, give it a star on GitHub!
